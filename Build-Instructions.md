@@ -1,7 +1,7 @@
 ## 1: Download and install tools
 ### All Platforms:
-**git**	1.9.0	http://git-scm.com/  
-**cmake**	3.1	http://www.cmake.org/download/
+- git	1.9.0	http://git-scm.com/  
+- cmake	3.1	http://www.cmake.org/download/
 
 ### Specific Platforms:
 **Windows**	
