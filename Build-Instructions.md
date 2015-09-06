@@ -36,6 +36,7 @@ Please make patches only to master or to the specific branch you are working on.
 Corinthia source release does not contain makefiles or microsoft solutions, instead,  cmake (see http://www.cmake.org) is used to generate the build files needed on a given platform. The build process can be adapted (TODO)
   
 ## Builds
+___
 
 ** TODO: This must yet be edited and you should not yet try to follow these instructions because it contains wrong information right now.  This section should move to it's own page, once I worked how to avoid this page turning up in top level links **
 
@@ -45,6 +46,9 @@ Corinthia source release does not contain makefiles or microsoft solutions, inst
 Not avilable yet.
 ### IOS (iPad / iPhone)
 Not avilable yet.
+
+___
+
 ### Linux (Ubuntu) 
 
 **Requirements**
@@ -106,8 +110,8 @@ Note that the build directory should be different from the source directory. The
     cd build  
     make  
 
-If you work locally or in a branch (recommend) do not do a "git pull".  
-If you want to build the editor, which is based on a non-conform apache license, please do:  
+- If you work locally or in a branch (recommend) do not do a "git pull".  
+- If you want to build the editor, which is based on a non-conforming Apache license, please do:  
 
     `cmake -G "Unix Makefiles" -D NONCONFORM_APACHE=1 ..`  
 
@@ -115,6 +119,7 @@ If you want to build the editor, which is based on a non-conform apache license,
 
     cd inbubator-corinthia  
     ./build/bin/dfutil -test ./tests   
+___
 
 ### OS-X
 
@@ -137,6 +142,8 @@ If you want to build the editor, which is based on a non-conform apache license,
 
 **Testing Corinthia**  
     Please see Linux (Ubuntu)  
+
+___
 
 ### Windows
 **Requirements** 
@@ -183,7 +190,7 @@ Manually downloaded libraries:
     mkdir build\target_include  
     mkdir build\target_lib  
 
-[TODO: not quite sure about the two lines?]
+[TODO: not quite sure about the two lines?]  
 copy downloaded files  
 Using our libraries:  
 
@@ -222,12 +229,12 @@ To rebuild the source, do the following:
     <open solution file and make project>  
 
 - If you work locally or in a branch (recommend) do not do a "git pull".  
-- If you want to build the editor, which is based on a non-conform apache license, please do:  
-    cmake -G "Visual studio 12" -D NONCONFORM_APACHE=1 ..  
+- If you want to build the editor, which is based on a non-conform apache license, please do:
+
+    `cmake -G "Visual studio 12" -D NONCONFORM_APACHE=1 ..` 
 
 **Testing Corinthia**  
 
      cd incubator-corinthia  
     ./build.win32/bin/dfutil -test ./tests  
     ./build.win64/bin/dfutil -test ./tests   
-
