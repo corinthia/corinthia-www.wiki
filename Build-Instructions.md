@@ -109,7 +109,7 @@ Note that the build directory should be different from the source directory. The
 If you work locally or in a branch (recommend) do not do a "git pull".  
 If you want to build the editor, which is based on a non-conform apache license, please do:  
 
-    cmake -G "Unix Makefiles" -D NONCONFORM_APACHE=1 ..  
+    `cmake -G "Unix Makefiles" -D NONCONFORM_APACHE=1 ..`  
 
 **Testing Corinthia**   
 
