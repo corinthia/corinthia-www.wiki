@@ -12,6 +12,8 @@ Please follow these guidelines when writing commit messages:
 
 http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html 
 
+**Optional**:  If you have a complex/medium/large size patch that you'd like to explain in more detail (or, discuss on the mailing list), you could use the Logmessage Scribe @ http://logmessage-scribe.appspot.com/ which will generate a logmessage template with all your changed functions, includes, defines and globals from a git patch that you can then just fill in.
+
 # Leaving a tidy history
 To make it easier for other developers to follow the progress of the code base, it's best to avoid pushing temporary "work in progress" commits where you're half-way through doing something that doesn't need to be shared immediately.  
 
