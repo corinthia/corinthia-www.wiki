@@ -7,7 +7,9 @@ Please see
 [[Linux|Building Linux]] 
 
 ##Building Corinthia 
-    Please see Linux (Ubuntu) for command line builds 
+Please see 
+[[Linux|Building Linux]]
+for command line builds 
  
 ##First time build using x-code:
  
