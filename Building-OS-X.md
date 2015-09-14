@@ -1,6 +1,4 @@
-### OS-X
-
-**Requirements**  
+##Requirements  
 Please see 
 [[Linux|Building Linux]] 
 
